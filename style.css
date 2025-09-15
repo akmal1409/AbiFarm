@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(23, 23, 23);
+    text-align: center;
+    align-items: center;
+}
+
+.itak{
+    color: white;
+    font-size: 80px;
+    text-shadow: 0px 0px 30px white;
+    
+}
+
+.h11{
+    color: white;
+    font-size: 50px;
+    text-shadow: 0px 0px 30px white;
+}
+
+.h12{
+  color: white;
+    font-size: 50px;  
+    text-shadow: 0px 0px 30px white;
+}
+
+.h13{
+    color: white;
+    font-size: 80px;
+    text-shadow: 0px 0px 30px white;
+}
+
+.img1{
+    width: 1740px;
+    height: 840px;
+}
+
+.b1{
+    background-color: darkslategrey;
+    color: white;
+    padding: 20px 60px;
+    font-size: 50px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 0px 50px darkslategray;
+    text-shadow: 0px 0px 10px white;
+}
+
+.a1{
+    text-decoration: none;
+    color: white;
+}
